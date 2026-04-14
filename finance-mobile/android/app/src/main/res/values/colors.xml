@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bgPrimary">#0F1117</color>
+    <color name="bgSecondary">#1A1D27</color>
+    <color name="greenAccent">#4ADE80</color>
+    <color name="textSubtle">#9CA3AF</color>
+    <color name="navSelected">#22C55E</color>
+    <color name="navUnselected">#9CA3AF</color>
+</resources>

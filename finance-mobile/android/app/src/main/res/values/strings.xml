@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finance Mobile Native</string>
+    <string name="sign_in">Sign in</string>
+    <string name="create_account">Create account</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="no_account">No account? Register</string>
+    <string name="have_account">Already have account? Login</string>
+    <string name="all_fields_required">All fields are required</string>
+    <string name="invalid_credentials">Invalid email or password. Try demo@pfms.com / demo123</string>
+    <string name="email_exists">Email already exists</string>
+    <string name="logout">Logout</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="amount">Amount</string>
+    <string name="description">Description</string>
+    <string name="date_hint">YYYY-MM-DD</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="amount_date_required">Amount and date are required</string>
+    <string name="transaction_saved">Transaction saved</string>
+    <string name="history">History</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="start_scan">Start Scan</string>
+    <string name="last_scanned">Last scanned value:</string>
+    <string name="no_scan_yet">No code scanned yet</string>
+    <string name="clear">Clear</string>
+    <string name="delete">Delete</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="add">Add</string>
+    <string name="scan">Scan</string>
+    <string name="welcome_name">Welcome, %1$s</string>
+    <string name="camera_permission_required">Camera permission is required to scan QR codes.</string>
+    <string name="scan_prompt">Scan a QR code</string>
+</resources>
